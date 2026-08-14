@@ -35,6 +35,20 @@ execute:
   code-summary: "expand for full code"
   fig-align: "center"
 
+# Supplementary figures and tables
+crossref:
+  custom:
+    - kind: float
+      reference-prefix: Figure S
+      space-before-numbering: false
+      caption-location: bottom
+      key: sfig
+    - kind: float
+      reference-prefix: Table S
+      space-before-numbering: false
+      caption-location: top
+      key: stbl
+
 # other quarto options
 from: markdown+emoji
 
@@ -69,51 +83,7 @@ library(readxl)
 
 ## Abstract
 
-<!-- Analysis starts here Analysis starts here Analysis starts here Analysis starts here -->
-
-```{r}
-#| label: analysis
-#| eval: false
-
-# choose analysis ---------------------------------------------------------
-
-# choose analyses
-do__orgdata <- 0
-do__analysis1 <- 0
-
-# r setup -----------------------------------------------------------------
-source(here("scripts", "r-setup.R"))
-
-# libraries & functions ---------------------------------------------------
-source(here("scripts", "libraries-and-functions.R"))
-
-# analysis options --------------------------------------------------------
-source(here("scripts", "analysis-options.R"))
-
-# analysis options --------------------------------------------------------
-source(here("scripts", "global-variables.R"))
-
-# if any analyses chosen, then do analysis
-anly_choices <- sapply(ls(pattern = "do__"), function(v) eval(parse(text = v)))
-do__anly <- ifelse(any(as.logical(anly_choices)), 1, 0)
-if (do__anly) {
-  
-  # organise data -----------------------------------------------------------
-  if (do__orgdata) source(here("scripts", "00-orgdata.R"))
-  
-  # analysis1 script --------------------------------------------------------
-  if (do__analysis1) source(here("scripts", "01-analysis1.R"))
-  
-}
-
-# close ---------------------------------------------------------------------
-source(here("scripts", "close.R"))
-
-```
-
 \newpage
-
-<!-- Document starts here Document starts here Document starts here Document starts here -->
 
 # Main message (25 words)
 

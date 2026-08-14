@@ -1,6 +1,8 @@
-# data organisation script ------------------------------------------------
+# data collection script --------------------------------------------------
 
-## a script `sourced` by the .qmd to organise the data for the analysis.
+# load config
+cnfg <- yaml::yaml.load_file(here::here("configs", "config.yml"))
+
 
 # info --------------------------------------------------------------------
 
@@ -25,7 +27,7 @@
 ## changelog
 
 
-# additional libraries ----------------------------------------------------
+# libraries for use as standalone script ----------------------------------
 
 
 # additional setup --------------------------------------------------------
@@ -51,7 +53,7 @@
 # )
 #
 # ## save image
-# if (save_it) {
+# if (cnfg$save_it) {
 #   fle_nm <- paste0(prj_nm, "-data.RData")
 #   save(list = save_lst, file = here("data", fle_nm))
 # }

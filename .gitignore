@@ -9,6 +9,8 @@ TODO.*
 
 # project specific files and directories #
 ##########################################
+configs/config.yml
+configs/config.yaml
 
 # git associated files #
 ########################
@@ -78,3 +80,4 @@ Thumbs.db
 
 # Large rasters #
 #################
+*.ncdf
