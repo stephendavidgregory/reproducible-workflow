@@ -28,7 +28,6 @@ local_data_dir: C:/locallocation/
 data_dirs: {"network": "//networklocation/", "local": "C:/locallocation"}
 
 
-
 ## spatial and temporal domain -----
 
 # project crs: wgs84 latlong
